@@ -1,0 +1,28 @@
+,count,unique,top,freq,mean,std,min,25%,50%,75%,max
+id_peserta,25000,25000,PST-000001,1,,,,,,,
+kode_kota,25000,239,K103,5577,,,,,,,
+indeks_pembangunan_kota,24479.0,,,,0.855084398872503,0.46459800329609496,0.448,0.74,0.91,0.92,9.49
+jenis_kelamin,19056,6,Laki-laki,17029,,,,,,,
+pengalaman_relevan,25000,2,Ada,18019,,,,,,,
+status_kuliah,24489,12,Tidak kuliah,17316,,,,,,,
+pendidikan,24317,18,S1,14548,,,,,,,
+jurusan,21257,26,STEM,18177,,,,,,,
+lama_pengalaman_thn,24916,42,>20,4276,,,,,,,
+ukuran_perusahaan,17281,8,50-99,4005,,,,,,,
+tipe_perusahaan,16939,9,Swasta (PT),12675,,,,,,,
+jeda_pindah_kerja_thn,24449,6,1,10489,,,,,,,
+jam_pelatihan,24532.0,,,,69.66570194032285,110.19789038227154,-332.0,23.0,47.0,90.0,4200.0
+ingin_pindah_kerja,25000.0,,,,0.25052,0.4333211745225608,0.0,0.0,0.0,1.0,1.0
+tanggal_daftar,25000,700,1/17/2023,72,,,,,,,
+sumber_info,24902,23,LinkedIn,7111,,,,,,,
+skor_tes_awal,24251.0,,,,62.70371531070883,26.458698688691968,11.1,52.4,62.0,71.5,999.0
+jumlah_modul_selesai,25000.0,,,,8.20668,7.6079720443193715,0.0,3.0,6.0,11.0,44.0
+sudah_ajukan_resign,25000,2,Belum,17337,,,,,,,
+skor_kepuasan_kerja,23662.0,,,,63.63416025695207,18.60724414318145,30.0,45.9,69.3,79.7,90.0
+persentase_kenaikan_gaji,23609.0,,,,9.703599051209286,6.663182647524038,0.0,2.89,11.37,15.71,20.0
+jarak_rumah_ke_kantor_km,23762.0,,,,30.354221025166233,17.356518915343692,1.0,15.0,30.0,45.0,60.0
+kegiatan_ekstrakurikuler,25000,4,Relawan,6337,,,,,,,
+akses_lamaran_linkedin,25000,3,Tidak Pernah,12568,,,,,,,
+estimasi_gaji_bulanan_juta,24916.0,,,,20.181169930968053,10.339250700753938,0.0,11.69,17.89,28.76,43.85
+kode_departemen_asal,25000,14944,IT-JTM-444,10,,,,,,,
+sertifikasi_it,25000,22,Tidak Ada,19955,,,,,,,

@@ -1,0 +1,10 @@
+,Accuracy,Precision,Recall,F1
+Direct | Konvensional (DT),0.9134,0.8285,0.8252,0.8269
+Direct | Bagging (RF),0.9416,0.9055,0.8563,0.8802
+Direct | Voting (LR+KNN+DT),0.8788,0.8606,0.6161,0.7181
+Preprocessing | Konvensional (DT),0.7064,0.4388,0.6377,0.5198
+Preprocessing | Bagging (RF),0.7988,0.5821,0.6827,0.6284
+Preprocessing | Voting (LR+KNN+DT),0.7406,0.4862,0.7204,0.5806
+Tuning | Konvensional (DT),0.757,0.5086,0.7403,0.603
+Tuning | Bagging (RF),0.7949,0.5699,0.7215,0.6368
+Tuning | Voting (LR+KNN+DT),0.768,0.5231,0.7812,0.6266
